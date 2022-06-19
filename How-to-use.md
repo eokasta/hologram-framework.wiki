@@ -95,3 +95,26 @@ Hologram hologram = builder.build(); // Build without register in a HologramRegi
 
 Hologram hologram = builder.build(registry); // Build with register on HologramRegistry.
 ```
+
+## [Hologram](https://github.com/eokasta/hologram-framework/blob/master/framework/src/main/java/com/github/eokasta/hologram/Hologram.java)
+This class is responsible for managing the actions of the hologram.
+```java
+org.bukkit.Location location = ...;
+org.bukkit.entity.Player player = ...;
+
+// Spawns the hologram to a location and shows it to all players who can see it.
+// It is necessary to summon the hologram before any action.
+hologram.spawn(location);
+
+// Completely destroys the hologram, removing it for all players.
+hologram.destroy();
+
+// Sets invisibility of the hologram to the player.
+hologram.invisible(player);
+
+// Shows all lines of the hologram to the player.
+hologram.show(player);
+
+// Teleports the hologram to a new location and updates it for all players who can see it.
+hologram.teleportTo(location.clone().add(1, 2, 3));
+```
