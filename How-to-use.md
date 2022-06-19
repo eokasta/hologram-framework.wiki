@@ -6,7 +6,6 @@ Initially this framework have three most important classes to be introduced: [Ho
 This class is responsible for registering update tasks and hologram listeners.
 
 By default, a created hologram will never update. Because of this, it is necessary to register the HologramRegistry.
-
 ```java
 import com.github.eokasta.hologram.HologramRegistry;
 
@@ -50,9 +49,15 @@ builder.addDynamicTextLine(player -> {
 );
 ```
 
+### Adding an empty line
+As linhas vazias são os espaços entre textos no holograma.
+
+```java
+builder.addEmptyLine();
+```
+
 ### Adding an action
 Actions are defined for click interactions on holograms.
-
 ```java
 // First example to add left click action to hologram.
 builder.addAction(HologramInteractAction.LEFT_CLICK, context -> {
