@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.eokasta:hologram-framework:1.0.1'
+    implementation 'com.github.eokasta:hologram-framework:1.0.2'
 }
 ```
 
@@ -27,7 +27,7 @@ dependencies {
     <dependency>
         <groupId>com.github.eokasta</groupId>
         <artifactId>hologram-framework</artifactId>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
