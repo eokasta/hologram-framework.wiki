@@ -87,3 +87,11 @@ builder.addRightClickAction(context -> {
     }
 );
 ```
+
+### Building hologram
+After all the features are added, it's time to build the hologram.
+```java
+Hologram hologram = builder.build(); // Build without register in a HologramRegistry.
+
+Hologram hologram = builder.build(registry); // Build with register on HologramRegistry.
+```
